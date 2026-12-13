@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tharindu-eee.github.io/circuitcraft-engineering/sitemap.xml

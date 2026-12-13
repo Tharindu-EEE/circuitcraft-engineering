@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396">
+  <rect width="1584" height="396" fill="#0B1220"/>
+  <g fill="none" stroke="#087EAC" stroke-width="3" opacity=".45">
+    <path d="M0 90h300l60 60h200M0 320h330l70-70h180M1584 70h-250l-60 60h-190M1584 330h-280l-55-55h-150"/>
+  </g>
+  <g fill="#00C8F0" opacity=".9">
+    <circle cx="360" cy="150" r="7"/><circle cx="400" cy="250" r="7"/><circle cx="1274" cy="130" r="7"/><circle cx="1249" cy="275" r="7"/>
+  </g>
+  <text x="792" y="180" fill="#F5F8FC" font-family="Arial,sans-serif" font-size="58" font-weight="700" text-anchor="middle">CircuitCraft Engineering</text>
+  <text x="792" y="238" fill="#A8B5C8" font-family="Arial,sans-serif" font-size="28" letter-spacing="4" text-anchor="middle">PCB DESIGN • EMBEDDED SYSTEMS • IOT</text>
+  <text x="792" y="282" fill="#00C8F0" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" text-anchor="middle">DESIGN • DEVELOP • INNOVATE</text>
+</svg>

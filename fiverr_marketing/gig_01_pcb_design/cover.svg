@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="769" viewBox="0 0 1280 769">
+  <rect width="1280" height="769" fill="#0B1220"/>
+  <rect x="55" y="55" width="1170" height="659" rx="24" fill="#101C32" stroke="#087EAC" stroke-width="3"/>
+  <g fill="none" stroke="#087EAC" stroke-width="4" opacity=".55">
+    <path d="M55 210h270l70 70h230M55 590h280l80-80h180M1225 180h-250l-70 70H700M1225 610h-270l-80-80H760"/>
+  </g>
+  <circle cx="395" cy="280" r="12" fill="#00C8F0"/><circle cx="415" cy="510" r="12" fill="#00C8F0"/>
+  <circle cx="905" cy="250" r="12" fill="#00C8F0"/><circle cx="875" cy="530" r="12" fill="#00C8F0"/>
+  <text x="640" y="330" fill="#F5F8FC" font-family="Arial,sans-serif" font-size="78" font-weight="700" text-anchor="middle">PCB DESIGN</text>
+  <text x="640" y="410" fill="#A8B5C8" font-family="Arial,sans-serif" font-size="34" text-anchor="middle">Schematic • Layout • KiCad</text>
+  <rect x="420" y="485" width="440" height="74" rx="37" fill="#00C8F0"/>
+  <text x="640" y="532" fill="#06121B" font-family="Arial,sans-serif" font-size="26" font-weight="700" text-anchor="middle">PROTOTYPE-READY DOCUMENTATION</text>
+</svg>

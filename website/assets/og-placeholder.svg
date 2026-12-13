@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0B1220"/>
+  <g fill="none" stroke="#087EAC" stroke-width="3" opacity=".65">
+    <path d="M0 160h240l55 55h180M0 470h310l55-55h110M1200 120H950l-60 60H760M1200 510H960l-50-50H820"/>
+    <circle cx="295" cy="215" r="9" fill="#00C8F0" stroke="none"/>
+    <circle cx="365" cy="415" r="9" fill="#00C8F0" stroke="none"/>
+    <circle cx="890" cy="180" r="9" fill="#00C8F0" stroke="none"/>
+  </g>
+  <text x="600" y="280" fill="#F5F8FC" font-family="Arial, sans-serif" font-size="72" font-weight="700" text-anchor="middle">CircuitCraft Engineering</text>
+  <text x="600" y="350" fill="#A8B5C8" font-family="Arial, sans-serif" font-size="34" text-anchor="middle">PCB Design • Embedded Systems • IoT</text>
+</svg>

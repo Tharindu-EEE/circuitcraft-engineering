@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="769" viewBox="0 0 1280 769">
+  <rect width="1280" height="769" fill="#0B1220"/>
+  <rect x="55" y="55" width="1170" height="659" rx="24" fill="#101C32" stroke="#087EAC" stroke-width="3"/>
+  <g fill="none" stroke="#087EAC" stroke-width="4" opacity=".7">
+    <path d="M240 235h380l90 90h260M240 535h380l90-90h260"/>
+  </g>
+  <circle cx="620" cy="385" r="145" fill="#0B1220" stroke="#00C8F0" stroke-width="8"/>
+  <path d="M620 310v150M545 385h150" stroke="#00C8F0" stroke-width="14" stroke-linecap="round"/>
+  <text x="640" y="650" fill="#F5F8FC" font-family="Arial,sans-serif" font-size="62" font-weight="700" text-anchor="middle">CIRCUIT REVIEW</text>
+  <text x="640" y="700" fill="#A8B5C8" font-family="Arial,sans-serif" font-size="28" text-anchor="middle">Diagnose • Review • Recommend</text>
+</svg>

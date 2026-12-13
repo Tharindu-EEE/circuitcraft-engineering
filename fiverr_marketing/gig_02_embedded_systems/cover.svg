@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="769" viewBox="0 0 1280 769">
+  <rect width="1280" height="769" fill="#0B1220"/>
+  <rect x="55" y="55" width="1170" height="659" rx="24" fill="#101C32" stroke="#087EAC" stroke-width="3"/>
+  <g fill="#00C8F0" opacity=".12">
+    <circle cx="640" cy="375" r="260"/><circle cx="640" cy="375" r="190"/>
+  </g>
+  <g fill="none" stroke="#087EAC" stroke-width="5"><rect x="500" y="235" width="280" height="280" rx="20"/><path d="M500 315h-110M780 315h110M500 435h-110M780 435h110"/></g>
+  <circle cx="390" cy="315" r="13" fill="#00C8F0"/><circle cx="890" cy="315" r="13" fill="#00C8F0"/><circle cx="390" cy="435" r="13" fill="#00C8F0"/><circle cx="890" cy="435" r="13" fill="#00C8F0"/>
+  <text x="640" y="615" fill="#F5F8FC" font-family="Arial,sans-serif" font-size="64" font-weight="700" text-anchor="middle">EMBEDDED &amp; IoT</text>
+  <text x="640" y="665" fill="#A8B5C8" font-family="Arial,sans-serif" font-size="28" text-anchor="middle">Arduino • ESP32 • ESP8266 • Sensors</text>
+</svg>
